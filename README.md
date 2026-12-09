@@ -3,11 +3,11 @@ Heroes of Might and Magic III ERA3 Localization for Chinese
 
 Purpose:
 
-To enlarge Chinese Font Characters display on Game Screen.
+To enlarge Chinese Font Character's Size for Displaying on Game Screen.
 
-Small font: Changing Pixel size from 10x10 to 12x12.
+Small font: Change Pixel size from 10x10 to 12x12.
 
-Medium font: Changing Pixel size from 12x12 to 16x16.
+Medium font: Change Pixel size from 12x12 to 16x16.
 
 How to compile:
 1. Download WinLibs Win32 (i686) from https://winlibs.com
