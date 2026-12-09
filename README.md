@@ -15,7 +15,7 @@ How to compile:
 
 Installation:
 1. Install Heroes of Might and Magic III ERA3 and Chinese localization Mod via Heroes Launcher(https://github.com/HeroesLauncher/heroeslauncher/releases).
-2. Copy wogcn.dll, HZK12, HZK16 and HZK24 files to <Game Folder>\Mods\Era Gaming Chn\EraPlugins
+2. Copy wogcn.dll, HZK12, HZK16 and HZK24 files to "Game Folder\Mods\Era Gaming Chn\EraPlugins"
 
 
 
