@@ -2,6 +2,7 @@
 Heroes of Might and Magic III ERA3 Localization for Chinese
 
 Purpose:
+
 To enlarge Chinese Font Characters display on Game Screen.
 
 Small font: Changing Pixel size from 10x10 to 12x12.
